@@ -4,12 +4,12 @@ import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDZdVCWf1_-EPoy9ymnODBiARvZeLsss-M",
-  authDomain: "coffeefuel-7d659.firebaseapp.com",
-  projectId: "coffeefuel-7d659",
-  storageBucket: "coffeefuel-7d659.firebasestorage.app",
-  messagingSenderId: "800727079253",
-  appId: "1:800727079253:web:d1ed2190cf107a87a4f7dc"
+  apiKey: process.env.REACT_APP_API_KEY,
+  authDomain: process.env.REACT_APP_AUTH_DOMAIN,
+  projectId: process.env.REACT_APP_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_APP_ID
 };
 
 const app = initializeApp(firebaseConfig);
